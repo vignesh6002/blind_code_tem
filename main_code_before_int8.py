@@ -1,6 +1,3 @@
-
-" activaate .venv =  .\.venv\Scripts\Activate.ps1"
-
 from ultralytics import YOLOWorld
 import cv2
 from threading import Thread
